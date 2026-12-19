@@ -1,0 +1,5 @@
+; VCORE milestone 1 demonstration (equivalent instruction stream; assembler arrives later)
+MOV R1, 10
+MOV R2, 20
+ADD R1, R2
+HALT

@@ -1,0 +1,10 @@
+^E:\APP\VEXUS\BUILD\CMAKEFILES\D0987DDCA999653B1ECD8570F0D931B9\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SE:/app/VEXUS -BE:/app/VEXUS/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/app/VEXUS/build/VCORE.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

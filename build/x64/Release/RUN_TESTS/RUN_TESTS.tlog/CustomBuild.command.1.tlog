@@ -1,0 +1,10 @@
+^E:\APP\VEXUS\BUILD\CMAKEFILES\D0987DDCA999653B1ECD8570F0D931B9\RUN_TESTS_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

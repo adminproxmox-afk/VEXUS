@@ -1,0 +1,19 @@
+Start testing: Dec 19 19:07 Фінляндія (зима)
+----------------------------------------------------------
+1/1 Testing: vcore_tests
+1/1 Test: vcore_tests
+Command: "E:/app/VEXUS/build/Release/vcore_tests.exe"
+Directory: E:/app/VEXUS/build
+"vcore_tests" start time: Dec 19 19:07 Фінляндія (зима)
+Output:
+----------------------------------------------------------
+All VCORE tests passed
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"vcore_tests" end time: Dec 19 19:07 Фінляндія (зима)
+"vcore_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 19 19:07 Фінляндія (зима)

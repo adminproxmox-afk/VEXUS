@@ -1,0 +1,7 @@
+E:/app/VEXUS/build/CMakeFiles/vcore.dir
+E:/app/VEXUS/build/CMakeFiles/vcore_demo.dir
+E:/app/VEXUS/build/CMakeFiles/vcore_app.dir
+E:/app/VEXUS/build/CMakeFiles/vcore_tests.dir
+E:/app/VEXUS/build/CMakeFiles/RUN_TESTS.dir
+E:/app/VEXUS/build/CMakeFiles/ALL_BUILD.dir
+E:/app/VEXUS/build/CMakeFiles/ZERO_CHECK.dir
